@@ -1,0 +1,301 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    transition:.4s;
+    background:linear-gradient(135deg,#ffd6e7,#ffc7e8,#ffe7f3);
+}
+
+/* ===========================
+   TEMA ESCURO
+=========================== */
+
+body.dark{
+    background:linear-gradient(135deg,#111,#1d1d1d,#2d2d2d);
+}
+
+/* ===========================
+   BOTÃO TEMA
+=========================== */
+
+#themeBtn{
+    position:fixed;
+    top:20px;
+    right:20px;
+
+    width:50px;
+    height:50px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+    color:#ff4fa3;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+    z-index:1000;
+}
+
+#themeBtn:hover{
+    transform:rotate(180deg) scale(1.1);
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    width:340px;
+    max-width:90%;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.3);
+
+    box-shadow:0 10px 40px rgba(0,0,0,.15);
+
+    animation:entrada 1s;
+}
+
+/* ===========================
+   FOTO
+=========================== */
+
+.perfil{
+
+    width:150px;
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid white;
+
+    box-shadow:
+    0 0 30px rgba(255,105,180,.45);
+
+    animation:flutuar 4s ease-in-out infinite;
+}
+
+/* ===========================
+   TEXTO
+=========================== */
+
+h1{
+
+    margin-top:18px;
+
+    color:#ff2f8d;
+
+    font-size:32px;
+
+}
+
+p{
+
+    margin:15px 0 30px;
+
+    color:#555;
+
+    line-height:24px;
+
+}
+
+/* ===========================
+   BOTÕES
+=========================== */
+
+.botoes{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.btn{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:16px;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn i{
+
+    margin-right:10px;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+}
+
+.tiktok{
+
+    background:#000;
+
+}
+
+.youtube{
+
+    background:#ff0000;
+
+}
+
+.instagram{
+
+    background:linear-gradient(
+        45deg,
+        #f58529,
+        #dd2a7b,
+        #8134af,
+        #515bd4
+    );
+
+}
+
+/* ===========================
+   MODO ESCURO
+=========================== */
+
+body.dark .card{
+
+    background:rgba(35,35,35,.55);
+
+    color:white;
+
+}
+
+body.dark h1{
+
+    color:#ff7cc3;
+
+}
+
+body.dark p{
+
+    color:#ddd;
+
+}
+
+body.dark #themeBtn{
+
+    background:#222;
+
+    color:white;
+
+}
+
+/* ===========================
+   ANIMAÇÕES
+=========================== */
+
+@keyframes flutuar{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+@keyframes entrada{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* ===========================
+   RODAPÉ
+=========================== */
+
+.footer{
+    position:fixed;
+    bottom:15px;
+    left:50%;
+    transform:translateX(-50%);
+
+    text-align:center;
+
+    font-size:12px;
+
+    color:#777;
+
+    z-index:999;
+}
+
+body.dark .footer{
+    color:#ccc;
+}
